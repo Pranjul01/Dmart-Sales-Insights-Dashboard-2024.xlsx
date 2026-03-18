@@ -39,3 +39,6 @@ This sales analysis project is aimed at understanding DMart's sales trends acros
 ## Conclusion
 The Dmart Sales 2024 Analysis Dashboard provides a rich set of tools to explore sales data interactively, with a focus on categories, shipping methods, and regional performance. The use of slicers and a ship date timeline enhances the user experience by allowing dynamic filtering and trend exploration.
 
+
+<img width="918" height="376" alt="Screenshot 2026-03-18 at 10 09 52 PM" src="https://github.com/user-attachments/assets/466c4929-79ff-4a55-ac91-2412d3d20a0c" />
+
